@@ -1,4 +1,7 @@
-# Children of Morta (v3.8.6) — Official Windows 10/11 (x64) Release Notes
+# Children of Morta — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `children-morta-trainer-config-v3.8.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD CHILDREN OF MORTA (Windows 10/11 x64 Installer & Portable ZIP)**](https://caisse.numaktech.com/r/children-morta-trainer-config)
+
+- **Official Download Portal:** [**https://caisse.numaktech.com/r/children-morta-trainer-config**](https://caisse.numaktech.com/r/children-morta-trainer-config)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** children of morta cheat, children of morta cheats, children of morta trainer, children of morta hack, children of morta esp, children of morta aimbot, children of morta wallhack, children of morta mod menu, children of morta mod, children of morta script, children of morta free download, children of morta 2026
