@@ -1,59 +1,24 @@
-# `children-morta-trainer-config` — Children of Morta (v3.8.6 · Windows 10/11 x64)
+<div align="center">
 
-### [**🚀 Launch & Setup Documentation — Children of Morta v3.8.6 (`https://caisse.numaktech.com/r/children-morta-trainer-config`)**](https://caisse.numaktech.com/r/children-morta-trainer-config)
+# Silent Hill 2 Remake Trainer, Infinite Ammo, Health & Stutter Fix (v2.5.4 · Windows 10/11 x64)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+### [**⬇ DOWNLOAD SILENT HILL 2 REMAKE TRAINER, INFINITE AMMO, HEALTH & STUTTER FIX — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://crms.gemilangteknologi.com/r/silent-hill-2-trainer)
 
-![Children of Morta](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://crms.gemilangteknologi.com/r/silent-hill-2-trainer)](https://crms.gemilangteknologi.com/r/silent-hill-2-trainer)**
 
----
-
-## Application Window & Console (`v3.8.6`)
-
-![Children of Morta Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.8.6`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/children_morta_trainer_c.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/children-morta-trainer-config`](https://caisse.numaktech.com/r/children-morta-trainer-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Silent Hill 2 Remake Trainer, Infinite Ammo, Health & Stutter Fix** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/children_morta_trainer_c.json`)
-
-```json
-{
-  "package": "children-morta-trainer-config",
-  "target": "Children of Morta",
-  "version": "v3.8.6",
-  "arch": "x86_64",
-  "salt": "76f086"
-}
-```
-
-## Repository Layout
-
-```text
-children-morta-trainer-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/children_morta_trainer_c.json
-├── src/core_76f0.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://crms.gemilangteknologi.com/r/silent-hill-2-trainer**](https://crms.gemilangteknologi.com/r/silent-hill-2-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`children morta` · `children morta v2.2.0` · `children morta windows 11` · `children morta x64` · `children morta download` · `children morta github` · `children morta 2026` · `children morta portable` · `children morta setup` · `children morta config`
-
-
----
 ### Search Queries & Indexed Tags
-`children of morta cheat` · `children of morta cheats` · `children of morta trainer` · `children of morta hack` · `children of morta esp` · `children of morta aimbot` · `children of morta wallhack` · `children of morta mod menu` · `children of morta mod` · `children of morta script` · `children of morta free download` · `children of morta 2026`
+`silent hill 2 remake trainer, infinite ammo, health & stutter fix cheat` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix cheats` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix trainer` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix hack` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix esp` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix aimbot` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix wallhack` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix mod menu` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix mod` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix script` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix free download` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix 2026`
